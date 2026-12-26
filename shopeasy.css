@@ -1,0 +1,28 @@
+.outer {
+    border: 5px solid black;
+  width:800px;
+text-align: center;
+margin: auto;
+   padding: 60px;
+}
+.inner {
+   width: 300px;
+    align-items: center;
+   padding:10px;
+    margin: 30px auto;
+text-align: start;
+   
+    border: 2px solid gray;
+}
+h1 {
+    background-color: black;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+}
+button{
+    background-color: blue;
+    width: 200px;
+padding: 10px;
+color: white;
+}
