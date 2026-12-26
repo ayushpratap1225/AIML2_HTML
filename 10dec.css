@@ -1,0 +1,26 @@
+.inner{
+    text-align: center;
+    display: inline-block;
+    height: 300px;
+    width: 200px;
+    margin: 15px;
+}
+.outer{
+   text-align: center;
+    font-size: 20px;
+    border: 5px solid black;
+    width: 60%;
+    
+    
+}
+#c1 {
+    
+    background-color: yellow;
+}
+#c2 {
+   
+    background-color: pink;
+}
+#c3 {
+        background-color: lightblue;
+}
