@@ -1,0 +1,14 @@
+.inner {
+    background-color: yellow;
+    font-size: 25px;
+    border:20px solid blue;
+    padding: 60px;
+    text-align: center;
+
+
+}
+.outer {
+    border: 5px solid black;
+    text-align: start;
+    padding: 20px;
+}
